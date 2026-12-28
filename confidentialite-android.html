@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Confidentialité — Quittance Simple sur Android</title>
+<style>
+:root { color-scheme: light; --ink:#17243a; --muted:#526079; --accent:#175a93; --line:#dce4ef; --paper:#ffffff; --bg:#f4f7fb; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--bg); font:1rem/1.65 system-ui,"Segoe UI",sans-serif; }
+header, main, footer { width:min(100% - 2rem, 55rem); margin-inline:auto; }
+header { padding:2rem 0 1rem; }
+.brand { margin:0; font-size:1.2rem; font-weight:750; }
+nav { display:flex; flex-wrap:wrap; gap:.6rem 1.3rem; margin-top:.7rem; }
+a { color:var(--accent); text-underline-offset:.18em; overflow-wrap:anywhere; }
+a:hover { text-decoration-thickness:.14em; }
+a:focus-visible { outline:3px solid #e6a824; outline-offset:4px; }
+main { background:var(--paper); border:1px solid var(--line); border-radius:1rem; padding:clamp(1.25rem,4vw,2.7rem); }
+h1 { font-size:clamp(1.85rem,5vw,2.5rem); line-height:1.18; letter-spacing:-.03em; margin:.3rem 0 1rem; }
+h2 { font-size:1.3rem; line-height:1.35; margin:2rem 0 .65rem; }
+h3 { font-size:1.05rem; margin:1.35rem 0 .45rem; }
+p { margin:.75rem 0; }
+ul,ol { padding-left:1.4rem; }
+li + li { margin-top:.4rem; }
+.lead { font-size:1.1rem; color:var(--muted); }
+.small, footer { color:var(--muted); font-size:.94rem; }
+footer { padding:1.5rem 0 2.5rem; }
+code { font: .95em ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere; }
+.skip { position:absolute; left:1rem; top:-5rem; background:white; padding:.8rem; z-index:2; }
+.skip:focus { top:1rem; }
+@media print { body { background:white; } main { border:0; padding:0; } nav,.skip { display:none; } header,main,footer { width:100%; } a { color:inherit; } }
+
+body { overflow-wrap:anywhere; }
+html { scroll-padding-top:1rem; }
+header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.3rem 1rem; }
+nav { margin:0; align-items:center; }
+nav a, nav strong { line-height:1.55; padding:.45rem 0; }
+.brand { display:inline-flex; gap:.65rem; align-items:center; color:var(--ink); text-decoration:none; padding:.25rem 0; }
+.brand svg { width:2.1rem; height:2.1rem; }
+.tag { display:inline-block; font-size:.9rem; font-weight:700; color:#15558e; background:#e9f2fe; padding:.25rem .75rem; border-radius:1rem; margin:0 0 .75rem; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; margin:1.65rem 0; }
+.device { border-radius:.85rem; border:1px solid var(--line); background:#f6f9fd; padding:1.2rem; }
+.device h2 { margin:0 0 1rem; }
+.device a { display:block; font-weight:650; line-height:1.5; padding:.85rem 0; }
+.device a + a { border-top:1px solid #d5e0ed; }
+.device a:last-child { padding-bottom:.25rem; }
+.contact { border-left:.22rem solid var(--accent); padding:.3rem 0 .3rem 1rem; margin:1.6rem 0 .25rem; }
+.contact h2 { margin:0 0 .4rem; }
+.contact p { margin:.3rem 0; }
+.toc { margin:1.5rem 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:.7rem 0; }
+.toc summary { cursor:pointer; padding:.3rem 0; font-weight:650; }
+.toc li a { display:inline-block; padding:.15rem 0; }
+summary:focus-visible { outline:3px solid #e6a824; outline-offset:3px; }
+footer p { margin:.3rem 0; }
+footer nav { gap:.4rem 1rem; }
+@media print { .toc, .tag, footer nav { display:none; } h2,h3 { break-after:avoid; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Accéder au contenu</a>
+<header><a class="brand" href="index.html"><svg viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="10" fill="#175a93"/><path d="M7 16 18 7l11 9M10 15v13h16V15M14 21l3 3 6-7" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Quittance Simple</a>
+<nav aria-label="Pages d’information"><a href="assistance-android.html">Assistance</a><strong aria-current="page">Confidentialité</strong></nav></header>
+<main id="contenu">
+<p class="tag">Android · Version 1.0</p>
+<h1>Confidentialité de Quittance Simple</h1>
+<p class="lead">Vos logements et vos documents sont conservés sur votre appareil. Vous choisissez les fichiers à exporter et leurs destinataires.</p>
+<p>Notice du <strong>28 décembre 2026</strong>, pour <strong>Quittance Simple 1.0 pour Android</strong> et les échanges volontaires avec son assistance. L’application est gratuite, sans compte utilisateur, publicité, prospection commerciale ni outil de suivi intégré.</p>
+<details class="toc"><summary>Sommaire</summary><ul><li><a href="#editeur">1. Éditeur et contact</a></li><li><a href="#informations">2. Informations utilisées sur votre appareil</a></li><li><a href="#conservation">3. Conservation et effacement</a></li><li><a href="#sauvegardes">4. Exports, restauration et sauvegardes système</a></li><li><a href="#assistance">5. Lorsque vous contactez l’assistance</a></li><li><a href="#internet">6. Consultation de pages sur Internet</a></li><li><a href="#droits">7. Vos droits</a></li></ul></details>
+<section id="editeur"><h2>1. Éditeur et contact</h2>
+<p>Quittance Simple est proposé par <strong>AD-ELI CAPITAL</strong>, SASU, 994 480 804 RCS Nanterre, 38 rue Jean-Pierre Timbaud, 92130 Issy-les-Moulineaux, France.</p>
+<p>Pour l’assistance ou une question sur vos données, écrivez à <a href="mailto:contact@ad-elicapital.fr">contact@ad-elicapital.fr</a>. Pour joindre la société par téléphone, appelez le <a href="tel:+33184191547">01 84 19 15 47</a>.</p>
+<p>AD-ELI CAPITAL traite les demandes qui lui sont adressées. L’éditeur ne dispose pas d’un historique centralisé des quittances des utilisateurs.</p></section>
+<section id="informations"><h2>2. Informations utilisées sur votre appareil</h2>
+<p>Vous saisissez les identités et adresses du bailleur et des locataires, les informations du logement, la période, le loyer, les charges et les versements reçus. Ces informations servent à préparer un PDF, conserver l’historique et faciliter les documents suivants.</p>
+<p>Les fiches logement, les données des documents et le brouillon sont enregistrés dans le dossier privé de l’application. L’interface, l’aide et la génération des PDF fonctionnent avec des ressources embarquées. Les calculs et le contenu des quittances ne sont pas envoyés à un serveur d’AD-ELI CAPITAL.</p>
+<p>Aucune adresse e-mail, aucun numéro de téléphone, identifiant bancaire ou mot de passe n’est demandé pour utiliser ces fonctions. L’application n’accède ni aux contacts, ni à la position GPS, ni à la caméra ou au microphone.</p></section>
+<section id="conservation"><h2>3. Conservation et effacement</h2>
+<p>Aucune expiration automatique des fiches ou des documents n’est prévue. Vous décidez de leur conservation selon vos besoins et obligations. Les anciens documents gardent les informations présentes lors de leur création. Modifier une fiche logement ne modifie pas ces documents.</p>
+<p><strong>Mes sauvegardes → Effacer les données locales</strong> permet, après confirmation, de supprimer les logements, l’historique et le brouillon de cet appareil. AD-ELI CAPITAL ne peut pas consulter ou effacer ces données à distance.</p>
+<p>Cette action ne supprime pas les fichiers déjà exportés, les copies transmises à d’autres personnes ni les anciennes sauvegardes système. La désinstallation peut faire perdre les données locales. Conservez d’abord vos sauvegardes et vos PDF utiles.</p>
+<p>L’application crée des fichiers temporaires dans son cache privé pour l’aperçu et le partage. Pour un partage, elle accorde à l’application choisie un accès en lecture au fichier sélectionné. Les copies temporaires partagées sont destinées à être supprimées après une heure ou au prochain lancement passé ce délai. Le système peut les supprimer plus tôt. Enregistrez une copie durable si nécessaire.</p></section>
+<section id="sauvegardes"><h2>4. Exports, restauration et sauvegardes système</h2>
+<p>Vous pouvez produire un PDF, une sauvegarde JSON des logements et de l’historique, ou une liste CSV des documents. Le JSON ne contient ni le brouillon en cours ni les fichiers PDF eux-mêmes. Ces exports peuvent contenir des identités, des adresses et des montants.</p>
+<p><strong>Vous choisissez la destination et terminez l’enregistrement ou l’envoi.</strong> L’ouverture de l’aperçu ou du menu de partage ne confirme pas que le fichier a été conservé ou transmis. Il n’existe aucun envoi automatique au locataire.</p>
+<p>Si vous sélectionnez une messagerie, un espace cloud ou une autre application, ce service reçoit la copie choisie et la traite selon ses propres conditions. L’import lit le fichier sélectionné dans le sélecteur Android. La restauration demande confirmation puis remplace les données locales.</p>
+<p>La sauvegarde automatique Android est désactivée pour cette application. Aucune synchronisation des logements ou des documents n’est proposée par Quittance Simple. Pour changer de téléphone, exportez votre sauvegarde JSON et conservez vos PDF séparément. Un outil de migration fourni par le fabricant de votre appareil peut avoir son propre fonctionnement.</p></section>
+<section id="assistance"><h2>5. Lorsque vous contactez l’assistance</h2>
+<p>Vous choisissez les informations que vous nous communiquez, comme votre adresse électronique ou vos coordonnées de rappel, le contenu de votre demande et les pièces jointes éventuelles. AD-ELI CAPITAL les utilise pour comprendre la demande, répondre et assurer son suivi, sur le fondement de son intérêt légitime à assister les utilisateurs. Elles ne sont pas utilisées pour la prospection commerciale.</p>
+<p>Le contact est facultatif. Un moyen de vous répondre et une description du problème sont nécessaires pour vous aider. Utilisez des exemples fictifs. Une quittance réelle ou une sauvegarde complète n’est généralement pas nécessaire.</p>
+<p>Les destinataires sont les personnes habilitées d’AD-ELI CAPITAL chargées de l’assistance et les prestataires techniques nécessaires aux échanges. Notre messagerie utilise <strong>OVHcloud Zimbra Starter</strong>. OVHcloud annonce un hébergement de ce service dans ses centres de données français et prévoit des traitements de sécurité, dont le filtrage antispam et antivirus.</p>
+<p>L’hébergement en France n’exclut pas les interventions techniques à distance prévues par OVHcloud, notamment depuis le Canada et le Royaume-Uni. Les conditions et garanties figurent dans son <a href="https://contract.eu.ovhapis.com/1.0/pdf/OVH_Data_Protection_Agreement-fr.pdf" rel="noopener noreferrer">accord de traitement des données</a> et sa <a href="https://contract.eu.ovhapis.com/1.0/pdf/OVH_Sub_processors-fr.pdf" rel="noopener noreferrer">liste de sous-traitants</a>. Vous pouvez nous contacter pour obtenir des précisions sur les garanties applicables.</p>
+<p><strong>La durée de conservation des échanges</strong> dépend de l’état de la demande, de la réponse apportée, des actions restant à effectuer et d’un éventuel besoin identifié lié à une obligation légale ou à un différend. Une demande résolue ne justifie pas une conservation indéfinie de tous les messages et pièces jointes. Les éléments devenus inutiles doivent être supprimés. Cette règle de gestion ne correspond pas à une purge automatique à date fixe.</p></section>
+<section id="internet"><h2>6. Consultation de pages sur Internet</h2>
+<p>La lecture de la notice et de l’assistance intégrées à l’application ne nécessite pas de connexion. Si vous choisissez d’ouvrir un lien Internet, le navigateur système consulte le site demandé et ce site reçoit les données techniques de cette connexion.</p>
+<p>Les pages d’assistance et de confidentialité accessibles sur <strong>glpimmobilier.github.io</strong> sont hébergées par <strong>GitHub Pages</strong>. GitHub indique enregistrer l’adresse IP des visiteurs pour la sécurité du service, y compris sans compte GitHub. Consultez sa <a href="https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages#collecte-de-donn%C3%A9es">documentation sur GitHub Pages</a>.</p>
+<p>GitHub décrit aussi les données techniques reçues lors d’une requête, les finalités, les destinataires, les critères de conservation et les droits dans sa <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a>. Cette déclaration prévoit des traitements dans plusieurs pays, dont les États-Unis, et expose les garanties associées aux transferts internationaux. Pour les traitements propres à GitHub, les coordonnées d’exercice des droits figurent dans cette déclaration.</p>
+<p>AD-ELI CAPITAL n’ajoute à ces pages ni formulaire, ni publicité, ni outil de mesure d’audience. Leur consultation ne transmet pas le contenu des quittances conservées dans l’application. Le site <strong>ad-elicapital.fr</strong> et la version web installable sont hébergés chez OVHcloud. Ils disposent de leurs propres informations de confidentialité.</p>
+<p>Ces pages sont hébergées par GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis. Pour toute question sur ce service, contactez <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#contact-us">GitHub</a>.</p></section>
+<section id="droits"><h2>7. Vos droits</h2>
+<p>Pour les informations détenues par AD-ELI CAPITAL, vous pouvez demander l’accès, la rectification, l’effacement ou la limitation, et exercer les droits d’opposition ou de portabilité lorsque leurs conditions s’appliquent. Écrivez à <a href="mailto:contact@ad-elicapital.fr">contact@ad-elicapital.fr</a>. Vous pouvez également adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener noreferrer">CNIL</a>.</p>
+<p>Pour les données conservées uniquement dans l’application, utilisez ses fonctions de consultation, de modification des fiches, d’export et d’effacement. Un locataire dont la demande concerne un document conservé par son bailleur doit s’adresser à celui-ci, car l’éditeur n’en détient pas une copie centrale.</p>
+<p>La personne qui prépare et partage un document reste responsable de l’usage des données qu’elle saisit, de l’information des personnes concernées et du choix des destinataires. En cas de modification, une nouvelle notice datée sera accessible dans « Aide et confidentialité » et sur cette page. Les changements seront indiqués dans les notes de mise à jour de l’application.</p></section>
+</main>
+<footer><p>Quittance Simple · AD-ELI CAPITAL</p>
+<nav aria-label="Informations complémentaires"><a href="index.html">Accueil</a><a href="https://ad-elicapital.fr/mentions-legales.html" rel="noopener noreferrer">Mentions légales</a><a href="licences.txt">Licences des composants PDF</a><a href="#contenu">Haut de page</a></nav>
+</footer>
+</body>
+</html>
